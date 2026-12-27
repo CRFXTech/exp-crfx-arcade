@@ -46,6 +46,24 @@ window.GAMES = [
     tags:     ["解謎", "小朋友", "休閒", "貓咪", "邏輯"],
   },
 
+  {
+    id:       "kuriman-dodge",
+    title:    "栗饅逃刀",
+    title_zh: "栗饅逃刀",
+    tagline:  "你就係嗰隻栗饅包，沿 300 cm 長枱滑向師傅，閃開頭頂落刀，捱到尾仲有肉剩就贏。",
+    tagline_en: "Dodge the chef's knives over 300 cm — reach the end with some bun left.",
+    path:     "games/kuriman-dodge/index.html",
+    thumb:    null,
+    accent:   "#ffb35c",
+    emoji:    "🔪",
+    players:  "1人",
+    minutes:  "1分鐘",
+    orientation: "portrait",
+    status:   "playable",
+    tags:     ["街機", "閃避", "反應", "高分挑戰"],
+    added:    "2026-12-28",
+  },
+
 /* ---- 下面係樣板，加新遊戲照抄 ---- */
   // {
   //   id:       "my-gdevelop-game",
